@@ -4,6 +4,10 @@ An interactive web page that teaches beginners the maqamat, the melodic modes of
 
 **[Open the page](https://ibrahimsobh.github.io/maqamat/)**
 
+[![The "Try it yourself" section: an on-screen piano with round quarter-tone keys, with one key lit red while a Rast melody plays](try-it-yourself.png)](https://ibrahimsobh.github.io/maqamat/)
+
+*The "Try it yourself" section while a melody in maqam Rast is playing. The red key is the note you hear, and the round keys are quarter tones.*
+
 ## What you can do
 
 - Hear how changing a single note turns a tune from joyful to sad
