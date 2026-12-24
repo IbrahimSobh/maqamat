@@ -4,17 +4,18 @@ An interactive web page that teaches beginners the maqamat, the melodic modes of
 
 **[Open the page](https://ibrahimsobh.github.io/maqamat/)**
 
-[![The "Try it yourself" section: an on-screen piano with round quarter-tone keys, with one key lit red while a Rast melody plays](try-it-yourself.png)](https://ibrahimsobh.github.io/maqamat/)
+[![The "Try it yourself" section: maqam choices on the right, rhythm choices on the left, and between them a piano with one key lit red while Rast plays with the maqsum rhythm](try-it-yourself.png)](https://ibrahimsobh.github.io/maqamat/)
 
-*The "Try it yourself" section while a melody in maqam Rast is playing. The red key is the note you hear, and the round keys are quarter tones.*
+*The "Try it yourself" section while maqam Rast plays with the maqsum rhythm. The red key is the note you hear, and the round keys are quarter tones.*
 
 ## What you can do
 
-- Hear how changing a single note turns a tune from joyful to sad
+- Choose a maqam and a rhythm, then hear each one alone or both together
 - Explore eight essential maqamat, each with a short melody
 - Play an on-screen piano that includes quarter tones
 - Switch between four sounds: piano, oud, ney and voice
 - Listen to five rhythms, including maqsum, baladi and saidi
+- Compare all the maqamat and rhythms side by side
 
 ## How it works
 
