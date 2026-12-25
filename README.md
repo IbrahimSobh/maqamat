@@ -14,12 +14,15 @@ An interactive web page that teaches beginners the maqamat, the melodic modes of
 - Explore eight essential maqamat, each with a short melody
 - Play an on-screen piano that includes quarter tones
 - Switch between four sounds: piano, oud, ney and voice
+- Hear one Arabic sentence as plain speech, then in each of the eight maqamat
 - Listen to five rhythms, including maqsum, baladi and saidi
 - Compare all the maqamat and rhythms side by side
 
 ## How it works
 
-The whole page is one HTML file, `index.html`. It uses no libraries, generates all its sounds in the browser, and works offline once downloaded.
+The whole page is one HTML file, `index.html`. It uses no libraries, generates its music in the browser, and works offline once downloaded.
+
+The spoken sentence uses Kareem, a computer voice from [Piper](https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/kareem) trained on the [arabicttstrain](https://github.com/AliMokhammad/arabicttstrain) recordings. The page changes its notes and timing with code.
 
 The melodies are simplified examples written for this page, not traditional pieces.
 
