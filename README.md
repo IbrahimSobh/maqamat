@@ -22,7 +22,7 @@ An interactive web page that teaches beginners the maqamat, the melodic modes of
 
 The whole page is one HTML file, `index.html`. It uses no libraries, generates its music in the browser, and works offline once downloaded.
 
-The spoken sentence uses Kareem, a computer voice from [Piper](https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/kareem) trained on the [arabicttstrain](https://github.com/AliMokhammad/arabicttstrain) recordings. The page changes its notes and timing with code.
+The spoken sentence uses Kareem, a computer voice from [Piper](https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/kareem). The page changes its notes and timing with code.
 
 The melodies are simplified examples written for this page, not traditional pieces.
 
